@@ -1,0 +1,20 @@
+span {
+    color: blueviolet;
+}
+
+h3 {
+    color: aquamarine;
+}
+
+a {
+    color: bisque;
+    background-color: green;
+}
+
+li {
+    color: rgb(255,140,0);
+}
+
+.hello {
+    color:turquoise;
+}
